@@ -525,6 +525,7 @@ robots.txt 之上正在形成的机器可读 AI 用途 / 许可声明机制。
 
 | 资源 | 说明 |
 |------|------|
+| [LLM-X-Factorer/awesome-geo-en](https://github.com/LLM-X-Factorer/awesome-geo-en) | 英文 GEO 资源列表（本列表的英文姊妹版）：论文、各 AI 引擎官方文档、标准与附样本量的行业研究 |
 | [awesome-geo](https://github.com/luka2chat/awesome-geo) | 英文 GEO 资源列表 |
 | [awesome-generative-engine-optimization](https://github.com/amplifying-ai/awesome-generative-engine-optimization) | 英文 GEO 资源指南 |
 | [DavidHuji/Awesome-GEO](https://github.com/DavidHuji/Awesome-GEO) | 学术研究方向论文索引 |
