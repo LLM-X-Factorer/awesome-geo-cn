@@ -59,7 +59,7 @@ GEO 关注内容在 AI 生成回答中被引用的情况；传统 SEO 关注内�
 | [C-SEO Bench: Does Conversational SEO Work?](https://openreview.net/forum?id=oTeixD3oZO) | NeurIPS 2025 D&B | 多任务 / 多领域 / 多竞争密度严格控制下，多数 GEO 方法基本无效；多方同时使用 GEO 时效果互相抵消 |
 | [AutoGEO: What Generative Search Engines Like and How to Optimize Web Content Cooperatively](https://openreview.net/forum?id=K8EinVWtUB)（[GitHub](https://github.com/cxcscmu/AutoGEO)） | ICLR 2026 | 由前沿 LLM 自动抽取生成式引擎的内容偏好规则，并以 GRPO 训练小模型 AutoGEO_Mini 执行改写，提出"协作式"内容优化框架 |
 | [MAGEO: Multi-Agent GEO via Reusable Strategy Learning](https://github.com/Wu-beining/MAGEO) | ACL 2026 Findings | Multi-agent 协作学习 GEO 策略，把"经验"沉淀为可复用技能 |
-| [E-GEO: A Testbed for GEO in E-Commerce](https://arxiv.org/abs/2511.20867) | 2025 | 电商 GEO benchmark（v2：13,747 条 query，各配 10 个 Amazon listing），评测 15 种 rewriting heuristics |
+| [E-GEO: A Testbed for GEO in E-Commerce](https://arxiv.org/abs/2511.20867) | NeurIPS 2026 E&D | 电商 GEO benchmark（13,746 条 query，各配 10 个 Amazon listing），评测 5 个生成式引擎 × 7 个改写模型 × 15 种 rewriting heuristics |
 | [Generative Engine Optimization: How to Dominate AI Search](https://arxiv.org/abs/2509.08919) | 2025 | AI 搜索引擎系统性偏向 earned media（第三方报道、行业媒体）而非品牌自有内容 |
 | [What Gets Cited: Competitive GEO in AI Answer Engines](https://arxiv.org/abs/2605.25517) | SIGIR 2026（Sprinklr） | 双文档受控测试床、252,000 次成对 A/B：主题相关性与列表位置影响最大，明确价格与较新时间戳稳定有益，纯格式化改动影响可忽略 |
 | [Source Coverage and Citation Bias in LLM vs. Traditional Search](https://arxiv.org/abs/2512.09483) | 2025 | 5.6 万查询实证：37% 被引域名为 LLM 搜索引擎独有、信源更多样，但可信度 / 政治中立性 / 安全性未优于传统搜索 |
@@ -72,6 +72,12 @@ GEO 关注内容在 AI 生成回答中被引用的情况；传统 SEO 关注内�
 | [Position: GEO Creates Underexamined Risks](https://arxiv.org/abs/2606.12439) | ICML 2026 Position Track | 指出 GEO 的三类风险：影响力集中、未披露的商业影响、学界与产业评测之间的盲区 |
 | [A Critical Survey of GEO (2023–2026)](https://arxiv.org/abs/2607.14035) | 2026 | 45 项研究的批判性综述：主题相关性与上下文位置是最可复现的因素；未发现在跨平台、纵向上稳定提升自然可发现性的技术 |
 | [GEO-Flag: Detecting and Measuring GEO-Optimized Web Content](https://arxiv.org/abs/2608.16824) | 2026 | GEO 内容检测基准与方法；在 10,095 个真实检索页面中估计 GEO 优化内容占 8.90%，2026 年修改的页面中占 16.36% |
+| [What Drives AI Citations? Content, Retrieval and Model Knowledge in GEO](https://arxiv.org/abs/2610.15033) | 多伦多大学 2026 | 15.8 万条回答 / 46.8 万条引用：ChatGPT 被引页面均来自其自身检索，检索结果解释的引用差异（32%）远高于页面属性（2.8%）；FAQ 块、结构化数据、页面速度仅在跨站比较中显示作用 |
+| [Understanding ChatGPT Citations: Evidence from Production Web Search](https://arxiv.org/abs/2610.15382) | 2026 | ChatGPT 5.2–5.5 Instant / Thinking 四种设置的检索-引用过程观测：Google 搜索与 OpenAI Responses API 两种外部代理合并后仅能还原约 1/4 的被引 URL |
+| [Answer Bubbles: Information Exposure in AI-Mediated Search](https://aclanthology.org/2026.findings-emnlp.8/) | EMNLP 2026 Findings | 11,000 条真实查询 × 5 个系统（含 Google AIO、Perplexity）：Wikipedia 与长文信源被过度引用，社交媒体与负面框架信源被低估；接入搜索后模糊限定语最多减少约 60% |
+| [Who Owns Digital News, and Who Gets Cited](https://arxiv.org/abs/2610.40164) | 2026 | 77 国 9,761 家新闻媒体所有权数据：主流 AI 系统的引用分布集中度最高为流量集中度的 2.08 倍；以本国语言提问时更倾向引用国有媒体 |
+| [Does the Citation Matter? Google AI Overviews for Medical Information](https://arxiv.org/abs/2610.39339) | 2026 | 3,611 个健康问题：AIO 触发率 96.4%，传统结果前 5 仅 44.4% 被 AIO 引用；约 56.7% 的被引陈述能被所引页面支持 |
+| [IntentGEO: Intent-aware GEO for Recommendation](https://arxiv.org/abs/2611.04225) | 2026 | 按用户意图（需求明确度 × 决策阶段）评测 GEO 改写：现有方法增益随意图变化，学习式 prompt 优化会漂移为泛化营销话术；提出 AMO 并在豆包上验证 |
 
 ### 中文 AI 搜索实证研究
 
@@ -80,6 +86,8 @@ GEO 关注内容在 AI 生成回答中被引用的情况；传统 SEO 关注内�
 | [What Do Chinese-Language Generative Search Engines Cite and Surface?](https://arxiv.org/abs/2607.15771) | 2026 | 4 个主流中文平台 Web + App 共 8 个入口、16 万条引用记录：品牌从引用池进入答案的比例 8.3%；被引页面半衰期约 39 天（高时效查询）/ 68 天（低时效）；同平台 App 与 Web 信源集合存在系统性差异 |
 | [Auditing Source Exposure in Baidu and Google AI Search](https://arxiv.org/abs/2609.24407) | WAC @ EMNLP 2026 | 百度与 Google 的 AI 概览跨语言审计：各平台-语言组合在概览触发率与可见信源上差异显著，信源域名重叠度低 |
 | [Who Anchors AI Overviews in Health? Baidu, Google, and the Geography of Authority](https://arxiv.org/abs/2609.06798) | 2026 | 12 国 4 语言 1,920 条健康查询：百度与 Google 的 AI 概览均倾向引向自家平台；改用当地官方语言提问，本地信源占比提升约 3.5–13.5 倍 |
+| [From Public Posts to AI-Search Citations: Measuring the Fragility of AI Search](https://arxiv.org/abs/2610.11932) | 2026 | 10 个 AI 搜索平台、17,211 条引用：各平台前 20 域名占引用 20.5%–70.8%；10 个平台中 8 个在 7 天内引用了研究者虚构的概念；以 14 美元购买的 GEO 服务产出 13 篇帖子，其中一个平台 1 小时内即引用 |
+| [GEOHunter: Mapping a Generative Engine Optimization Network in the Wild](https://arxiv.org/abs/2611.26564) | 2026 | 在 3 个中文 UGC 平台识别出一个付费 GEO 网络：1,985 个账号、推断 466,357 条投放；中美 9 个生成式引擎的可检索被引页面中 4.5%–20% 可归因于该网络 |
 
 ### 引用机制与对抗性研究
 
@@ -95,9 +103,13 @@ GEO 关注内容在 AI 生成回答中被引用的情况；传统 SEO 关注内�
 | [FACTUM: Mechanistic Detection of Citation Hallucination in Long-Form RAG](https://arxiv.org/abs/2601.05866) | ECIR 2026 | 将"引用幻觉"建模为注意力与前馈通路的协调失败，4 种机制性打分法检测虚假引用，AUC 较 SOTA 最高 +37.5% |
 | [Counter-GEO-Bench](https://arxiv.org/abs/2609.02316) | EMNLP 2026 | 针对信息扭曲型 GEO 的防御基准：3 种现成防护（Granite Guardian / Llama Guard 3 / NeMo）攻击成功率相对降幅最多 5.7% |
 | [One Polluted Page Is Enough（FORGE）](https://arxiv.org/abs/2606.13610) | EMNLP 2026 Findings | 12 个 LLM 推荐系统均受网页污染影响：单个污染页面误荐率最高 27%，前 3 条全部替换时达 73.8%；推理模式不能缓解 |
-| [SafeGEO: GEO Risks in Recommendation Agents](https://arxiv.org/abs/2606.28356)（[GitHub](https://github.com/QianfengWen/SafeGEO)） | EMNLP 2026 | 22 种 GEO 攻击变体 × 600 个推荐案例：缺陷产品进入推荐集的比例最多提升 83.2 个百分点 |
+| [SafeGEO: GEO Risks in Recommendation Agents](https://aclanthology.org/2026.emnlp-main.603/)（[GitHub](https://github.com/QianfengWen/SafeGEO)） | EMNLP 2026 | 22 种 GEO 攻击变体 × 600 个推荐案例：缺陷产品进入推荐集的比例最多提升 83.2 个百分点 |
 | [Evaluating Deep-Search Agents under Hierarchical Web Evidence Poisoning（HAE-GEO）](https://arxiv.org/abs/2609.06027) | 2026 | 追踪深度搜索智能体从接触投毒证据到识别、修正的完整轨迹的基准 |
 | [Assessing Attack Surfaces in Generative Search Engines through Publisher Attributes](https://arxiv.org/abs/2608.15814) | CIKM 2026 | 政治领域生成式搜索引擎的投毒攻击面分析，从引用选择与个性化两个角度 |
+| [Characterizing Adversarial GEO via Implicit Brand Injection](https://arxiv.org/abs/2611.04005) | 2026 | 在文章中只插入一处与上下文融合的品牌提及（IBIBench：1,000 篇文章 × 60 个合成品牌）：Hit@10 最高 82.2%，品牌提及率最高 62.7% |
+| [Security of Deep Research Agents: Agenda Seeding against Research Planning](https://arxiv.org/abs/2611.20045) | 2026 | 3,520 次沙盒深度研究运行：常规 GEO 与 prompt injection 基本无效，仅引入虚构评估指标的 agenda seeding 使攻击目标在 16%–28% 的报告中排第一 |
+| [Source Preference in the Wild: How LLM Agents Favor Items by Source](https://arxiv.org/abs/2610.03195) | 2026 | 12 个 agent 模型、3 个领域：来自偏好信源、少满足一项需求的条目约 2/3 情况下仍被选中，反向情况几乎不发生 |
+| [Fetch, Read, Reuse: How AI Search Agents Bend the Web's Rules](https://arxiv.org/abs/2611.30546) | 2026 | OpenAI / Anthropic / xAI / Google 搜索 API 与 10 个 App 的黑盒测量：OpenAI 与 xAI 不遵守 robots.txt，无服务读取纯 JS 内容；抓取副本跨用户复用 30 分钟至 1 天以上 |
 
 ### 关键量化数据（来自 KDD 2024 论文）
 
@@ -146,20 +158,22 @@ GEO 关注内容在 AI 生成回答中被引用的情况；传统 SEO 关注内�
 - [抖音关于持续规范信息来源标注的公告（第一期）](https://95152.douyin.com/article/27471774868064641) — 时事、公共政策、社会热点类内容须标注信息来源（2026-03）
 - [今日头条关于倡导合理使用 AI 创作工具的公告](https://www.toutiao.com/article/7315328675526853183/) — 禁止用 AI 工具发布未经证实、无官方信源或违背事实等 5 类内容；声明为 AI 创作不免除创作者责任（头条安全中心，2023-12）
 - [今日头条关于滥用 AI 手段生成低质内容的治理公告（一）](https://www.toutiao.com/article/7442290390092268042/) — 重点处置模板化盘点类 AI 写作、AI 标题党、AI 捏造虚假事件三类内容（头条号，2024-11）
+- [今日头条关于升级治理 AI 低质内容的公告](https://www.toutiao.com/article/7685596458091692585/) — 治理 AI 批量生产的模板化内容与"虚构包装成纪实"类内容（2026-09-15）
+- [抖音关于治理恶意营销号滥用 AI 的公告](https://95152.douyin.com/article/263251793156820522) — 公示 AI 批量生成诱导互动内容起号、AI 仿冒公众人物带货、AI 批量炮制虚假信息、AI 恐怖迷信内容导流四类案例，并指出部分账号背后存在教学黑产组织（2026-10-28）
 - [豆包搜索：站点权威度分级说明](https://www.volcengine.com/docs/87772/2518319) — 豆包搜索将信源分为非常权威 / 正常权威 / 一般权威 / 一般不权威四级，并列出"非常权威"站点范围（政府网站、央媒、985/211 高校官网等）（火山引擎，2026-06 首发，2026-08 更新）
 
-**独立搜索产品**：AI 抖音 / 头条搜索 / 悟空搜索 / 闪电搜索
+**独立搜索产品**：[抖音搜索](https://so.douyin.com/) / [头条搜索](https://so.toutiao.com/)（悟空搜索原域名 wukong.com 现为「小悟空」AI 工具集）
 
 **关键数据**：
 
-- 2026 年 6 月月活 3.82 亿（[QuestMobile《2026 年 AI 应用市场发展半年报》](https://www.questmobile.com.cn/research/report/2076954943839809537/)）
+- 2026 年 9 月活跃用户 4.19 亿、9 月 30 日日活 1.81 亿（[QuestMobile《2026 年三季度 AI 应用市场发展报告》](https://www.questmobile.com.cn/research/report/2112396781593624578)）
 - 截至 2026 年 6 月日均 tokens 调用量 180 万亿（2026 火山引擎 FORCE 大会，[IT之家](https://www.ithome.com/0/967/330.htm)）
 
 ### 腾讯系
 
 **大模型**：腾讯混元大模型（Tencent HY，备案号 网信算备440305295988701230071号）
 
-**生态构成**：腾讯元宝（C 端 AI 助手）+ [ima](https://ima.qq.com/)（腾讯 AI 知识管家）+ 微信公众号 + 视频号 + 微信搜一搜 + QQ 浏览器
+**生态构成**：腾讯元宝（C 端 AI 助手）+ [元宝搜索](https://so.qq.com/)（AI 网页搜索，可搜索公众号 / 视频号 / 腾讯新闻内容，2026-11）+ [ima](https://ima.qq.com/)（腾讯 AI 知识管家）+ 微信公众号 + 视频号 + 微信搜一搜 + QQ 浏览器
 
 **官方资源**：
 
@@ -200,7 +214,7 @@ GEO 关注内容在 AI 生成回答中被引用的情况；传统 SEO 关注内�
 
 **关键数据**：
 
-- 2026 年 6 月千问 App 月活 1.67 亿（[QuestMobile 半年报](https://www.questmobile.com.cn/research/report/2076954943839809537/)）
+- 2026 年 9 月千问 App 活跃用户 1.58 亿（[QuestMobile 2026 Q3](https://www.questmobile.com.cn/research/report/2112396781593624578)）
 - 2026 年 2 月千问（Qwen）C 端应用月活超 3 亿（阿里巴巴 2026 财年 Q3 财报）
 - Qwen 系列全球累计下载超 30 亿次，衍生模型超 30 万个（阿里巴巴 2027 财年 Q1 财报，2026-08，[快科技](https://news.mydrivers.com/1/1145/1145195.htm)）
 - [Qwen3.8](https://www.stdaily.com/web/gdxw/2026-08/03/content_558298.html) 2026-08-03 发布，总参数 2.4 万亿，Qwen3.8-Max / Qwen3.8-27B 已开源
@@ -225,7 +239,7 @@ GEO 关注内容在 AI 生成回答中被引用的情况；传统 SEO 关注内�
 
 **创作者规则**：
 
-- [AI 流量分析功能上线公告](https://ziyuan.baidu.com/wiki/3519) — 百度搜索资源平台提供站点内容被 AI 引用、曝光、点击的数据，分阶段开放（2026-09-15）
+- [AI 流量分析功能上线公告](https://ziyuan.baidu.com/wiki/3519) — 百度搜索资源平台提供站点内容被 AI 引用、曝光、点击的数据，分阶段开放（2026-09-15；[工具入口](https://ziyuan.baidu.com/aiflow/index)）
 - [百度搜索的工作原理](https://ziyuan.baidu.com/college/articleinfo?id=3541) — 抓取、索引、排序流程，排序维度含相关性、权威性、时效性（2023-12）
 - [百度搜索优质内容解读](https://ziyuan.baidu.com/college/articleinfo?id=3137) — 百度搜索对优质内容的定义与评估维度（2023-11）
 - [百度搜索违规低质页面问题说明](https://ziyuan.baidu.com/college/articleinfo?id=3528) — 影响索引与展现的低质、作弊问题类型（2023-08）
@@ -239,13 +253,18 @@ GEO 关注内容在 AI 生成回答中被引用的情况；传统 SEO 关注内�
 
 中文生成式 AI 服务受《互联网信息服务算法推荐管理规定》《互联网信息服务深度合成管理规定》《生成式人工智能服务管理暂行办法》约束，各厂商模型的网信算备号、备案状态以官方备案系统公示为准。
 
-- [互联网信息服务算法备案系统](https://beian.cac.gov.cn) — 网信办官方备案查询入口，可核验各厂商网信算备编号
-- [第十八批深度合成服务算法备案信息公告](https://www.cac.gov.cn/2026-07/17/c_1786032856662750.htm) — 网信办 2026-07-17 发布（深度合成算法按批次公示）
+- [互联网新技术新应用信息服务备案系统](https://beian.cac.gov.cn) — 网信办官方备案查询入口，一体化办理生成式 AI、算法、深度合成、区块链备案，可核验各厂商网信算备编号；2026-11-09 上线，原「互联网信息服务算法备案系统」同步停用（[通告](https://www.cac.gov.cn/2026-11/09/c_1795978604463007.htm)）
+- [第十九批深度合成服务算法备案信息公告](https://www.cac.gov.cn/2026-10/30/c_1795114304542687.htm) — 网信办 2026-10-30 发布（深度合成算法按批次公示）
 - [2025 年生成式人工智能服务已备案信息公告](https://www.cac.gov.cn/2026-01/09/c_1769688009588554.htm) — 截至 2025-12-31 累计 748 款服务备案、435 款应用登记（网信办）
-- [生成式人工智能服务已备案信息公告（2026 年 7–8 月）](https://www.cac.gov.cn/2026-09/14/c_1791136833136332.htm) — 截至 2026-08-31 累计 1112 款服务备案、731 款应用登记（网信办）
+- [生成式人工智能服务已备案信息公告（2026 年 9–10 月）](https://www.cac.gov.cn/2026-11/20/c_1796918603542950.htm) — 9–10 月新增备案 133 款、登记 224 款；截至 2026-10-31 累计 1245 款服务备案、955 款应用登记（网信办）
 - [人工智能拟人化互动服务管理暂行办法](https://www.cac.gov.cn/2026-04/10/c_1777558395078289.htm) — 五部门 2026-04-10 发布、2026-07-15 施行，规范持续性情感互动类 AI 服务
 - [人工智能生成合成内容标识办法](https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm) — 四部门 2025-03-14 印发、2025-09-01 施行，规定 AI 生成合成内容的显式 / 隐式标识
 - [「清朗·整治AI应用乱象」专项行动](https://www.cac.gov.cn/2026-04/30/c_1779289298718765.htm) — 中央网信办 2026-04-30 部署；整治问题中列明"使用 GEO（生成式搜索引擎优化）技术恶意营销等方式实施 AI 数据投毒"及"对引用信源缺乏交叉验证和风险提示机制，未标注引用信息链接"（[第一阶段](https://www.news.cn/politics/20260706/4ce1356eb1b34e878c3fa1e2d9e5da1f/c.html) / [第二阶段](https://www.cac.gov.cn/2026-09/02/c_1790099041364574.htm)工作通报）
+
+**GEO 团体标准**（行业协会发布，非强制性）：
+
+- [T/CAACCHINA 001–005—2026《生成式引擎优化（GEO）》](http://www.caacchina.org/news/notice/2026/0916/527.html) — 中国商务广告协会，五部分：通论及术语与定义 / 服务商评估规范 / 计价、评估与测量规范 / 可信语料规范 / 服务流程合规与安全要求（2026-09 公布）
+- [T/CAAAD 046—2026《生成式引擎优化服务要求》](https://digitalad.china-caa.org/TechLab/pdf/TCAAAD%20046-2026.pdf) — 中国广告协会，2026-10-13 发布、10-23 实施；同批另有 [T/CAAAD 047《生成式引擎优化效果监测与验证要求》](https://digitalad.china-caa.org/TechLab/pdf/TCAAAD%20047-2026.pdf)、[T/CAAAD 048《内容源主体分类分级与选用要求》](https://digitalad.china-caa.org/TechLab/pdf/TCAAAD%20048-2026.pdf)
 
 ### 独立内容平台
 
@@ -276,7 +295,7 @@ GEO 关注内容在 AI 生成回答中被引用的情况；传统 SEO 关注内�
 | [Kimi](https://www.kimi.com/) | 月之暗面 | 长上下文大模型，K 系列模型开源（[Kimi K3](https://www.news.cn/tech/20260717/01c04372f89a46e480206e1da2fb8e8c/c.html)，2026-07）；[开放平台](https://platform.kimi.com/)原 platform.moonshot.cn |
 | [DeepSeek](https://www.deepseek.com/) | 深度求索 | 开源大模型（V / R 系列；[V4 预览版](https://news.sciencenet.cn/htmlnews/2026/4/563641.shtm)，2026-04）；[算法备案公示](https://cdn.deepseek.com/policies/zh-CN/model-algorithm-disclosure.html)：网信算备110108970550101240011号、网信算备330105747635301240017号 |
 | [秘塔 AI 搜索](https://metaso.cn/) | 上海秘塔网络科技 | AI 搜索产品，提供搜索 API |
-| [纳米 AI](https://www.n.cn/) | 360 | 原 360 AI 搜索 / 纳米 AI 搜索 |
+| [纳米 AI](https://nami.n.cn/) | 360 | 原 360 AI 搜索 / 纳米 AI 搜索（n.cn 现跳转至「纳米 Work」办公平台）；页脚公示网信算备110105199127801230013号 |
 | [智谱清言](https://chatglm.cn/) | 智谱 | 基于 GLM 系列大模型，[开放平台](https://www.bigmodel.cn/)提供联网搜索 API |
 | [天工](https://www.tiangong.cn/) | 昆仑万维 | 现定位为 AI 办公智能体 |
 | [阶跃 AI](https://chat.stepfun.com/) | 阶跃星辰 | 原"跃问"；[算法备案公示](https://chat.stepfun.com/legal/registration)：网信算备310104654638201240011号、网信算备310104654638201240037号 |
@@ -290,9 +309,11 @@ GEO 关注内容在 AI 生成回答中被引用的情况；传统 SEO 关注内�
 
 为 AI 爬虫提供结构化的网站内容导航。类似于 sitemap.xml 对搜索引擎的作用。
 
-- [llms.txt 官方规范](https://llmstxt.org/)
+- [llms.txt 官方规范](https://llmstxt.org/) — 当前为 v2.1（2026-11 修订），新增以 `<link rel="alternate" type="text/markdown">` / `rel="describedby"` 或 HTTP `Link` 头声明 Markdown 版本与 llms.txt 的发现机制
 - [thedaviddias/llms-txt-hub](https://github.com/thedaviddias/llms-txt-hub) — llms.txt 采用站点目录与示例库，附 llmstxt-cli
 - [Google：Optimizing for Generative AI Features on Google Search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) — Google 搜索官方 AI 功能优化指南，写明 Google 搜索不需要 llms.txt 等额外 AI 文本文件，并介绍 Search Console 生成式 AI 效果报告
+- [Google：Control how your content is used for generative AI](https://developers.google.com/search/docs/fundamentals/gen-ai-controls) — 列出 5 种控制方式：Search Console 中的搜索生成式 AI 开关（AI Overviews / AI Mode）、Google-Extended、GoogleOther、nosnippet / max-snippet、noindex；写明 2027 年初支持 `__usage_ai-training` 训练偏好信号（2026-11）
+- [Google：Attribution and factuality in Search generative AI features](https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality) — AI Overviews / AI Mode 选源流程：排名结果 → query fan-out → grounding 与佐证引用 → 链接展示（2026-11）
 
 ### robots.txt AI 爬虫配置
 
@@ -313,10 +334,11 @@ Allow: /
 **主流 AI 爬虫官方文档**（User-Agent、IP 段与 robots.txt 控制）：
 
 - [OpenAI 爬虫总览](https://developers.openai.com/api/docs/bots) — GPTBot（训练）/ OAI-SearchBot（ChatGPT 搜索引用索引）/ ChatGPT-User / OAI-AdsBot
-- [Anthropic 爬虫说明](https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler) — ClaudeBot（训练）/ Claude-User / Claude-SearchBot（搜索）
+- [Anthropic 爬虫说明](https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler) — ClaudeBot（训练）/ Claude-User / Claude-SearchBot（搜索）/ Claude-Agent（托管浏览器）；2026-10-30 起识别通用 AI 训练偏好信号，robots.txt 明确列出 ClaudeBot 时以其规则为准
 - [Perplexity 爬虫文档](https://docs.perplexity.ai/docs/resources/perplexity-crawlers) — PerplexityBot（搜索索引）/ Perplexity-User
 - [Amazon 爬虫文档](https://developer.amazon.com/amazonbot) — Amazonbot / Amzn-SearchBot（Alexa、Rufus）/ Amzn-User
 - [Applebot 与 Applebot-Extended](https://support.apple.com/en-us/119829) — 可在 robots.txt 中退出 Apple 基础模型训练
+- [Bing：Your content, your choice](https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/) — Bing / Copilot 新增独立的 AI 训练偏好与页面级 AI Grounding 偏好（meta / X-Robots-Tag），2027-02-01 起执行；2027-03-01 后 NoArchive / NoCache 不再作为 AI 用途偏好（2026-10-30）
 - [Google 常用爬虫文档](https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers) — 含 Google-Extended（控制 Gemini 训练与 grounding，无独立 User-Agent，不影响 Google 搜索）
 - [百度 Baiduspider 说明](https://help.baidu.com/question?prod_en=master&class=Baiduspider) — 百度搜索爬虫官方 FAQ（百度未公布独立的 AI 训练退出 token）
 - [华为 PetalBot 说明](https://webmaster.petalsearch.com/site/petalbot) — Petal 搜索爬虫官方说明
@@ -325,7 +347,7 @@ Allow: /
 
 中文大模型厂商与搜索服务商面向开发者提供的联网搜索接口文档（返回字段与信源说明）。
 
-- [豆包搜索产品简介](https://www.volcengine.com/docs/87772/2272949) — 火山引擎面向大模型的联网搜索 API，返回网页权威度、发布时间等字段（原"联网搜索"）
+- [豆包搜索产品简介](https://www.volcengine.com/docs/87772/2272949) — 火山引擎面向大模型的联网搜索 API，返回网页权威度、发布时间等字段（原"联网搜索"）；[发布记录](https://docs.volcengine.com/docs/networked-search/new-feature-release-record?lang=zh)显示 2026-08（Global 版）/ 2026-10（Custom 版）新增 `IcpHostOnly` 参数，可限定只搜索 ICP 备案网站
 - [百度搜索 API（千帆）](https://cloud.baidu.com/doc/qianfan-api/s/Wmbq4z7e5) — 返回 references 引用字段，支持按站点、时间过滤
 - [Kimi 联网搜索最佳实践](https://platform.kimi.com/docs/guide/best-practices-for-web-search) — Search / Search Pro / Fetch 接口，返回结果含 `authority` 来源权威性字段
 - [智谱联网搜索](https://docs.bigmodel.cn/cn/guide/tools/web-search) — Web Search API / Search Agent，文档称整合智谱自研引擎及搜狗、夸克
@@ -333,6 +355,7 @@ Allow: /
 - [阶跃星辰网页搜索 API](https://platform.stepfun.com/docs/zh/api-reference/search/search) — 支持按 programming / research / gov / business 领域检索
 - [360 智脑 web 搜索（360 智搜）](https://ai.360.com/docs/77655138f0) — 360 智脑开放平台搜索接口
 - [博查 AI 开放平台](https://open.bochaai.com/) — Web Search API 与 Reranker API
+- [DeepSeek Search & Fetch API](https://api-docs.deepseek.com/guides/search/) — 自研搜索引擎驱动的 Search（返回 `authority`、`rerank_score` 等字段，支持 `site:` / `after:` 等语法）与网页抓取 Fetch 接口，按成功请求计费
 
 ### 内容访问与许可标准
 
@@ -342,6 +365,7 @@ robots.txt 之上正在形成的机器可读 AI 用途 / 许可声明机制。
 - [Cloudflare Pay Per Crawl](https://blog.cloudflare.com/introducing-pay-per-crawl/) — 以 HTTP 402 向未付费 AI 爬虫返回定价；配套 AI Crawl Control 已正式可用。2026-07 起 AI 爬虫按 Search / Training / Agent 三类管理，2026-09-15 起启用新默认值（[公告](https://blog.cloudflare.com/content-independence-day-ai-options/)）
 - [RSL（Really Simple Licensing）1.0](https://rslstandard.org/rsl) — 机器可读内容许可标准，区分 ai-train / ai-input / ai-index / search 等用途（2025-12 发布）
 - [IETF AI Preferences（aipref）工作组](https://datatracker.ietf.org/wg/aipref/about/) — 标准轨草案：AI 用途偏好词汇 + HTTP `Content-Usage` 头附着机制（更新 RFC 9309）
+- [draft-kelley-aipref-training-preference-signal](https://datatracker.ietf.org/doc/draft-kelley-aipref-training-preference-signal/) — 个人草案（非工作组文件），在 robots.txt 中定义 `__usage_ai-training` 训练偏好 token，`User-agent: *` 不匹配该 token；Google、Microsoft、Anthropic 于 2026-10-30 宣布支持
 
 ### 内容协商（向 AI 返回 Markdown）
 
@@ -376,7 +400,6 @@ robots.txt 之上正在形成的机器可读 AI 用途 / 许可声明机制。
 | [AI2HU/gego](https://github.com/AI2HU/gego) | Go 实现的 GEO 工具，追踪跨 LLM 的品牌曝光，提供 REST API |
 | [aircodelabs/llms-txt-generator](https://github.com/aircodelabs/llms-txt-generator) | AI 驱动的 llms.txt / llms-full.txt 生成器，支持 MCP 集成 Cursor 与 Claude Desktop |
 | [apify/actor-llmstxt-generator](https://github.com/apify/actor-llmstxt-generator) | Apify Actor 形式的 llms.txt 生成器，基于 Website Content Crawler |
-| [Blimeo/llms-txt-generator](https://github.com/Blimeo/llms-txt-generator) | Web 应用 + Worker 系统，自动监控静态站点变化并生成 llms.txt |
 | [nowork-studio/notfair-plugin](https://github.com/nowork-studio/notfair-plugin) | 面向 AI agent 的开源 SEO / GEO / 营销 skills 集（原 toprank） |
 | [ngmisl/llmstxt](https://github.com/ngmisl/llmstxt) | Python 工具，将代码仓库压缩为 LLM 友好的单一 .txt 文件 |
 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 开源 RAG 引擎，基于深度文档理解（GitHub 91k+ stars） |
@@ -398,12 +421,16 @@ robots.txt 之上正在形成的机器可读 AI 用途 / 许可声明机制。
 | [limelit-co/open](https://github.com/limelit-co/open) | 自托管 AI 可见性追踪（BYOK），单 Go 二进制 + SQLite，覆盖 ChatGPT / Claude / Perplexity / Gemini / AIO（Apache 2.0） |
 | [leopard627/fire-your-seo-agency](https://github.com/leopard627/fire-your-seo-agency) | SEO / AEO / GEO / LLMO 审计与优化 Claude Code skill，含韩国 Naver 支持（MIT） |
 | [OranAi-Ltd/orangeo-ai-visibility-skill](https://github.com/OranAi-Ltd/orangeo-ai-visibility-skill) | AI 可见性准备度检查 skill：robots.txt / llms.txt / Schema / 引用信号 / 竞品差距（MIT） |
+| [yaojingang/GEOInflow](https://github.com/yaojingang/GEOInflow) | 自托管网站与 AI 爬虫分析：爬虫身份与用途识别（含字节 / 百度 / Kimi / 腾讯混元）、抓取覆盖率、AI 搜索引荐与转化（MIT） |
+| [Fangx-AI/geo-doctor](https://github.com/Fangx-AI/geo-doctor) | 中英双语 GEO skill 集，覆盖豆包 / DeepSeek / Kimi / ChatGPT / Claude 的可见性采样、爬虫检查与复查流程，适用 Claude Code / Codex（MIT） |
+| [craftsail/craftsail-growth](https://github.com/craftsail/craftsail-growth) | 自托管 GEO 监测面板（单 Go 二进制），追踪 ChatGPT / Claude / Gemini / Perplexity / DeepSeek / Kimi / 豆包 / GLM / MiniMax 的品牌提及与引用（AGPL-3.0） |
 
 ### 内容生成
 
 | 工具 | 说明 |
 |------|------|
 | [md2red](https://github.com/LLM-X-Factorer/md2red) | Markdown 转小红书图文卡片 |
+| [yaojingang/GEOFlow](https://github.com/yaojingang/GEOFlow) | 开源 GEO 内容工程与多站点分发平台，含 AI 质检、托管站点与浏览器辅助发布（AGPL-3.0） |
 
 ---
 
@@ -420,14 +447,14 @@ robots.txt 之上正在形成的机器可读 AI 用途 / 许可声明机制。
 
 | 数据点 | 来源 |
 |--------|------|
-| 美国 58.5% / 欧盟 59.7% 的 Google 搜索为零点击 | [SparkToro × Datos 2024](https://sparktoro.com/blog/2024-zero-click-search-study-for-every-1000-us-google-searches-only-374-clicks-go-to-the-open-web-in-the-eu-its-360/) |
+| 2026 年 1–4 月美国 68.01% 的 Google 搜索为零点击（Similarweb 面板；2024 版基于 Datos 面板为 58.5%，两版口径不同） | [SparkToro × Similarweb 2026](https://sparktoro.com/blog/in-2026-less-than-one-third-of-google-searches-still-send-a-click/) / [2024 版](https://sparktoro.com/blog/2024-zero-click-search-study-for-every-1000-us-google-searches-only-374-clicks-go-to-the-open-web-in-the-eu-its-360/) |
 | 19 个 GA4 站点 AI 来源会话同比 +527%（2025 年 1–5 月 vs 2024 年同期） | [Previsible 2025](https://searchengineland.com/ai-traffic-up-seo-rewritten-459954) |
 | ChatGPT / Gemini / Copilot 引用的 URL 仅 12% 位于 Google 前 10 | [Ahrefs 2025](https://ahrefs.com/blog/ai-search-overlap/) |
 | AI 搜索访客价值（按转化率）为传统自然搜索访客的 4.4 倍 | [Semrush 2025](https://www.semrush.com/blog/ai-search-seo-traffic-study/) |
 | Ahrefs 自家站点 AI 搜索访客转化率为传统自然搜索的 23 倍（单站案例） | [Ahrefs 2025](https://ahrefs.com/blog/ai-search-traffic-conversions-ahrefs/) |
 | 自设问题集测评中，AI 助手引用知乎频率 29.9%，内容社区中最高（B 站 7.6%） | [量子位智库 2025/05](https://www.qbitai.com/2025/05/285761.html) |
-| 中国生成式 AI 用户规模突破 7 亿、普及率超 50%（截至 2026 年上半年） | [CNNIC《生成式人工智能应用发展报告（2026）》](https://www.21jingji.com/article/20260929/herald/b55c0ac8c4012cc9f5320c6bf5156b67.html) |
-| AI 原生 App 月活 4.99 亿（2026-06：豆包 3.82 / 千问 1.67 / DeepSeek 1.29 亿） | [QuestMobile 2026 半年报](https://www.questmobile.com.cn/research/report/2076954943839809537/) |
+| 中国生成式 AI 用户规模突破 7 亿、普及率超 50%（截至 2026 年上半年） | [CNNIC《生成式人工智能应用发展报告（2026）》](https://www.cnnic.net.cn/n4/2026/1008/c88-11704.html) |
+| AI 原生 App 月活 5.46 亿（2026-09：豆包 4.19 / 千问 1.58 / DeepSeek 1.23 亿） | [QuestMobile 2026 Q3](https://www.questmobile.com.cn/research/report/2112396781593624578) |
 | YouTube 提及与 AI 可见度相关性最高（≈0.737），高于品牌网络提及（0.66–0.71） | Ahrefs 2025（75K 品牌） |
 | AI 搜索被引域名整体 Top：Reddit、YouTube、LinkedIn、Wikipedia、Forbes | Peec AI 2026（3000 万来源） |
 
@@ -446,14 +473,17 @@ robots.txt 之上正在形成的机器可读 AI 用途 / 许可声明机制。
 | [2025 中国生成式 AI 市场五大趋势](https://www.rolandberger.com/zh/Insights/Publications/2025中国生成式AI市场的五大趋势分享.html) | 罗兰贝格 2025 | AI 智能体、多模态、硬件融合等趋势分析 |
 | [2026 年 GEO 生成式引擎优化行业研究报告](https://pdf.dfcfw.com/pdf/H3_AP202602111819871548_1.pdf) | 艾瑞咨询 2026 | 中文 GEO 行业研究报告：定义、误区、案例、市场规模 |
 | [GEO White Paper 2026](https://cn.ceibs.edu/sites/portal.prod1.dpmgr.ceibs.edu/files/GEO_White_Paper_2026.pdf) | 中欧国际工商学院（CEIBS）2026 | 学术机构发布的中文 GEO 白皮书 |
-| [《生成式人工智能应用发展报告（2026）》](https://www.21jingji.com/article/20260929/herald/b55c0ac8c4012cc9f5320c6bf5156b67.html) | CNNIC 2026/09 | 截至 2026 年上半年生成式 AI 用户规模突破 7 亿、普及率超 50%；76.0% 用户用于智能问答 |
+| [《生成式人工智能应用发展报告（2026）》](https://www.cnnic.net.cn/n4/2026/1008/c88-11704.html) | CNNIC 2026/09 | 截至 2026 年上半年生成式 AI 用户规模突破 7 亿、普及率超 50%；76.0% 用户用于智能问答 |
 | [第 57 次《中国互联网络发展状况统计报告》](https://www.news.cn/tech/20260302/66c4ab06b6f34f8d806b416b3acc9f0b/c.html) | CNNIC 2026 | 截至 2025-12 生成式 AI 用户规模 6.02 亿、普及率 42.8%（较 2024 年底增长 141.7%） |
+| [QuestMobile 2026 年三季度 AI 应用市场发展报告](https://www.questmobile.com.cn/research/report/2112396781593624578) | QuestMobile 2026/10 | 2026-09 AI 原生 App 月活 5.46 亿（同比 +82.1%）；豆包 / 千问 / DeepSeek 活跃用户 4.19 / 1.58 / 1.23 亿 |
 | [QuestMobile 2026 年 AI 应用市场发展半年报](https://www.questmobile.com.cn/research/report/2076954943839809537/) | QuestMobile 2026/07 | 2026-06 AI 原生 App 月活 4.99 亿（同比 +85.4%）；豆包 / 千问 / DeepSeek 月活 3.82 / 1.67 / 1.29 亿 |
 | [QuestMobile 2026 年一季度 AI 应用洞察](https://www.questmobile.com.cn/research/report/2046482337382842370/) | QuestMobile 2026/04 | AI 原生 App 月活 4.46 亿；豆包 / 千问 / DeepSeek 月活 3.45 / 1.66 / 1.27 亿，活跃率 33.5% / 17.1% / 21% |
 | [新榜智汇 AI 引用数据分析](https://www.newrank.cn/report/detail/433) | 新榜研究院 2026/03 | 1683.6 万联网信源拆解：元宝引用源约 10% 为微信公众号，豆包 TOP5 信源 3 个来自字节系 |
 | [QuestMobile AI 平台采信逻辑与信源偏好研究](https://news.qq.com/rain/a/20260526A03HGO00) | QuestMobile 2026/05 | 按行业拆解豆包 / 千问 / DeepSeek 信源结构（旅游"目的地发现类"携程引用率 58.3% 居首） |
 | [QuestMobile 2026 上半年 AI 旅游应用趋势洞察](https://news.ifeng.com/c/8sswh42rgQI) | QuestMobile 2026/05 | 携程在旅游问答整体引用率豆包 82.6% / 千问 75.9% / DeepSeek 64%；66.2% 用户仍回传统 App 二次核实 |
 | [SuperCLUE 中文大模型基准测评](https://www.superclueai.com/) | SuperCLUE | 中文通用大模型综合基准，按月发布榜单 + 年度报告（区别于 SuperCLUE-AISearch 搜索专项） |
+| [新榜智汇 GEO 行业信源榜（2026-10）](https://geo.newrank.cn/news/11611) | 新榜智汇 2026/11 | 10 个行业 × 6 个平台（深度思考模式，月度更新，未披露样本量）：抖音占豆包总榜引用 43%，微信公众平台占元宝 14%，百家号占百度 AI 21% |
+| [QuestMobile 2026 购车场景下 AI 推荐机制研究报告](https://www.questmobile.com.cn/research/report/2125128544321359874) | QuestMobile 2026/11 | DeepSeek / 豆包 / 千问 / 元宝的车型推荐问答：引用率前 10 信源合计贡献 65.1% 内容，其中汽车垂直媒体占 46.9% |
 | [消费决策场景 AI 搜索洞察——2026 年重点行业 GEO 差异化策略研究报告](https://report.iresearch.cn/report/202608/4849.shtml) | 艾瑞咨询 2026/08 | 消费决策中的 AI 搜索行为，B2C / B2B 细分行业 GEO 策略与案例 |
 
 ### 英文评测与研究报告
@@ -475,8 +505,10 @@ robots.txt 之上正在形成的机器可读 AI 用途 / 许可声明机制。
 | [AI Traffic Grows but Retail Sites Lag in AI Search Visibility（2026 Q1）](https://business.adobe.com/blog/ai-traffic-surge-retail-sites-not-machine-readable) | Adobe Analytics 2026/04 | 2026 Q1 美国零售站点 AI 来源流量同比 +393%；2026/03 AI 流量转化率较非 AI 高 42% |
 | [How Query Language Reshapes AI Citations](https://www.tryprofound.com/blog/how-query-language-reshapes-ai-citations) | Profound 2026 | 32.5 亿条 AI 引用、7 个模型、14 个国家：按查询语言对比信源类型分布差异 |
 | [Social Media AI Citations Study 2026](https://higoodie.com/blog/social-media-ai-citations-study-2026/) | Goodie 2026/09 | 2026 年 1–8 月社交媒体在 AI 搜索引用中的占比由 4.9% 升至 7.2% |
-| [Q3 2026 AI Citation Trends Report](https://tinuiti.com/research-insights/research/ai-citation-trends-report/) | Tinuiti 2026 | 季度 AI 引用趋势报告 |
+| [AI Citation Trends Report（Q4 2026）](https://tinuiti.com/research-insights/research/ai-citation-trends-report/) | Tinuiti 2026/11 | 基于 Profound 数据的季度报告（6 平台 × 9 品类，未披露样本量）：社交媒体占 Google AI Overviews 引用 20% |
 | [2026 Generative AI Landscape Report](https://www.similarweb.com/corp/reports/2026-generative-ai-landscape/) | Similarweb 2026 | 生成式 AI 平台流量、引荐与市场格局年度报告 |
+| [How Stable Are AI Citations?（37,500 条引用）](https://ahrefs.com/blog/how-stable-are-ai-citations/) | Ahrefs 2026/10 | 5 个 AI 工具连续 20 天同题追踪：次日引用消失比例 50%（AIO）至 83%（Copilot）；连续 20 天被引的不足 7%；消失的引用约 75% 在 20 天内回归 |
+| [AI Citations to Social Media & UGC](https://www.semrush.com/blog/ai-citations-social-media-ugc/) | Semrush 2026/11 | 18 个 UGC / 社交域名（含 Bilibili）2026 年 1–8 月美国数据：Google AIO / AI Mode / Gemini 合计月引用量 +52%，ChatGPT −44% |
 
 ---
 
