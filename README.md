@@ -17,6 +17,7 @@ GEO 关注内容在 AI 生成回答中被引用的情况；传统 SEO 关注内�
 - [工具](#工具)
 - [课程与教程](#课程与教程)
 - [行业数据](#行业数据)
+- [数据出处核对](#数据出处核对)
 - [实测研究与测评](#实测研究与测评)
 - [中文研究与索引项目](#中文研究与索引项目)
 - [英文资源（精选）](#英文资源精选)
@@ -450,13 +451,35 @@ robots.txt 之上正在形成的机器可读 AI 用途 / 许可声明机制。
 | 2026 年 1–4 月美国 68.01% 的 Google 搜索为零点击（Similarweb 面板；2024 版基于 Datos 面板为 58.5%，两版口径不同） | [SparkToro × Similarweb 2026](https://sparktoro.com/blog/in-2026-less-than-one-third-of-google-searches-still-send-a-click/) / [2024 版](https://sparktoro.com/blog/2024-zero-click-search-study-for-every-1000-us-google-searches-only-374-clicks-go-to-the-open-web-in-the-eu-its-360/) |
 | 19 个 GA4 站点 AI 来源会话同比 +527%（2025 年 1–5 月 vs 2024 年同期） | [Previsible 2025](https://searchengineland.com/ai-traffic-up-seo-rewritten-459954) |
 | ChatGPT / Gemini / Copilot 引用的 URL 仅 12% 位于 Google 前 10 | [Ahrefs 2025](https://ahrefs.com/blog/ai-search-overlap/) |
-| AI 搜索访客价值（按转化率）为传统自然搜索访客的 4.4 倍 | [Semrush 2025](https://www.semrush.com/blog/ai-search-seo-traffic-study/) |
-| Ahrefs 自家站点 AI 搜索访客转化率为传统自然搜索的 23 倍（单站案例） | [Ahrefs 2025](https://ahrefs.com/blog/ai-search-traffic-conversions-ahrefs/) |
+| AI 搜索访客价值（按转化率）为传统自然搜索访客的 4.4 倍（口径见[数据出处核对](#数据出处核对)） | [Semrush 2025](https://www.semrush.com/blog/ai-search-seo-traffic-study/) |
+| Ahrefs 自家站点 AI 搜索访客转化率为传统自然搜索的 23 倍（单站案例）（口径见[数据出处核对](#数据出处核对)） | [Ahrefs 2025](https://ahrefs.com/blog/ai-search-traffic-conversions-ahrefs/) |
 | 自设问题集测评中，AI 助手引用知乎频率 29.9%，内容社区中最高（B 站 7.6%） | [量子位智库 2025/05](https://www.qbitai.com/2025/05/285761.html) |
 | 中国生成式 AI 用户规模突破 7 亿、普及率超 50%（截至 2026 年上半年） | [CNNIC《生成式人工智能应用发展报告（2026）》](https://www.cnnic.net.cn/n4/2026/1008/c88-11704.html) |
 | AI 原生 App 月活 5.46 亿（2026-09：豆包 4.19 / 千问 1.58 / DeepSeek 1.23 亿） | [QuestMobile 2026 Q3](https://www.questmobile.com.cn/research/report/2112396781593624578) |
 | YouTube 提及与 AI 可见度相关性最高（≈0.737），高于品牌网络提及（0.66–0.71） | Ahrefs 2025（75K 品牌） |
 | AI 搜索被引域名整体 Top：Reddit、YouTube、LinkedIn、Wikipedia、Forbes | Peec AI 2026（3000 万来源） |
+
+---
+
+## 数据出处核对
+
+GEO 文章里流传较广的英文数字，逐条对照原文：只写原文的口径、样本和日期，不下判断。KDD 2024 论文的数字见[关键量化数据](#关键量化数据来自-kdd-2024-论文)。
+
+| 流传说法 | 原文怎么说 | 出处 |
+|---------|-----------|------|
+| 2026 年搜索量将下降 25% | 2024-02-19 新闻稿中的预测，对象是"传统搜索引擎量"；新闻稿没有给出基准年、数据和方法，完整报告只对 Gartner 客户开放 | [Gartner 2024-02](https://www.gartner.com/en/newsroom/press-releases/2024-02-19-gartner-predicts-search-engine-volume-will-drop-25-percent-by-2026-due-to-ai-chatbots-and-other-virtual-agents) |
+| 60% 的搜索是零点击 | 美国 58.5%、欧盟 59.7% 的 Google 搜索没有点击任何结果；Datos 面板，覆盖桌面和 Android（移动端只有 2024 年 1–5 月）；零点击包括没点击就换了新搜索词的情况 | [SparkToro 2024-07](https://sparktoro.com/blog/2024-zero-click-search-study-for-every-1000-us-google-searches-only-374-clicks-go-to-the-open-web-in-the-eu-its-360/) |
+| AI 摘要让点击率下降 34.5% | 30 万关键词的 Search Console 聚合数据，桌面端第一名点击率，2024 年 3 月对比 2025 年 3 月，以没有 AI 摘要的信息类关键词为对照；文章开头称之为相关关系；2026 年复测为 58% | [Ahrefs 2025-04](https://ahrefs.com/blog/ai-overviews-reduce-clicks/) |
+| 有 AI 摘要时点击率 8%，没有时 15% | 900 名 KnowledgePanel Digital 成年人 2025 年 3 月的浏览记录；结果页上有没有 AI 摘要，是第三方爬虫在 2025 年 4 月 7–17 日重新抓取后判断的 | [Pew 方法说明 2025-05](https://www.pewresearch.org/data-labs/2025/05/23/methodology-metered-data-ai/) |
+| AI 搜索访客价值是自然搜索的 4.4 倍；2028 年 AI 流量超过自然搜索 | 4.4 倍比较的是非 Google 的 AI 来源与自然搜索的转化率，没有说明站点数、时间段和转化的定义；2028 年超过是文章自称的"基于历史数据和用户采用率的外推" | [Semrush 2025-07](https://www.semrush.com/blog/ai-search-seo-traffic-study/) |
+| AI 搜索访客转化率是自然搜索的 23 倍 | Ahrefs 自家网站 30 天的数据；没有定义"注册"，也没有给出绝对数 | [Ahrefs 2025-06](https://ahrefs.com/blog/ai-search-traffic-conversions-ahrefs/) |
+| 80% 的消费者依赖零点击结果；自然流量下降 15–25% | 约 80% 的消费者表示至少 40% 的搜索依赖零点击结果（Bain–Dynata 调查，n=1,117，2024-12）；15–25% 原文写作"估计"，没有说明方法 | [Bain 2025-02](https://www.bain.com/insights/goodbye-clicks-hello-ai-zero-click-search-redefines-marketing/) |
+| 一半消费者在用 AI 搜索；2028 年影响 7500 亿美元收入 | "一半消费者"来自 1,927 名美国消费者的调查（2025-08）；7500 亿美元和 20–50% 流量下降的脚注分别是"McKinsey projection"和"McKinsey analysis"，没有公开方法 | [McKinsey 2025-10](https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/new-front-door-to-the-internet-winning-in-the-age-of-ai-search) |
+| ChatGPT 周活 7 亿 | OpenAI 与哈佛作者的 NBER 工作论文：2025 年 7 月周活 7 亿；对 2024-05 至 2025-06 约 110 万条消费者对话抽样分类，"寻求信息"占比从 14% 升到 24%；不含未登录、企业版和选择退出的用户，未经同行评审 | [NBER w34255 2025-09](https://www.nber.org/papers/w34255) |
+| 品牌网络提及与 AI 可见度相关性 0.664 | Spearman 相关，只统计 Google AI Overviews；75,000 个 DR 40 以上的品牌，排除了在 AI 摘要中零提及的品牌；外链的相关性为 0.218 | [Ahrefs 2025-05](https://ahrefs.com/blog/ai-overview-brand-correlation/) |
+| AI 摘要让搜索使用量增长 10% 以上 | 指美国、印度等市场中会出现 AI 摘要的那类查询的查询量，来自 2024-09 至 2025-04 的内部实验；不是用户数，也不是点击数 | [Google I/O 2025-05](https://blog.google/products/search/google-search-ai-mode-update/) |
+| Google 称自然点击量基本稳定 | 原文说总自然点击量"同比相对稳定"，"高质量点击"（用户没有很快返回的点击）略有增加；没有给出任何数字、样本或方法 | [Google 2025-08](https://blog.google/products/search/ai-search-driving-more-queries-higher-quality-clicks/) |
+| AI 流量暴涨 1,200%，而且转化更好 | 1,200% 是 2025 年 2 月对比 2024 年 7 月，不是同比，基于超过 1 万亿次美国零售网站访问；同一篇说 AI 流量与付费搜索、邮件相比"仍然有限"，转化概率比其他流量低 9% | [Adobe 2025-03](https://blog.adobe.com/en/publish/2025/03/17/adobe-analytics-traffic-to-us-retail-websites-from-generative-ai-sources-jumps-1200-percent) |
 
 ---
 
