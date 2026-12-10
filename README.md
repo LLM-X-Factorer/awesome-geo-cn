@@ -393,6 +393,7 @@ robots.txt 之上正在形成的机器可读 AI 用途 / 许可声明机制。
 | [Semrush AI Visibility Toolkit](https://www.semrush.com/kb/1493-ai-visibility-toolkit) | AI 搜索可见度分析（Semrush 已于 2026-04 被 Adobe 收购） | 付费 |
 | [Profound](https://www.tryprofound.com/) | AI 搜索引用监测 | 付费 |
 | [新榜智汇 Geowise](https://geo.newrank.cn/) | 中文 AI 搜索可见度与信源监测，覆盖豆包 / 元宝 / DeepSeek / 千问等 | 付费 |
+| [CrakSEO AI Search Visibility MCP](https://docs.crakseo.com/mcp-servers/ai-visibility) | 托管 MCP 服务器，在 Claude / ChatGPT / Cursor 等 AI 客户端中直接检查品牌在 ChatGPT、Perplexity、Claude、Gemini 回答中的提及，以及 Google AI Overviews 的引用来源 | 按次付费 |
 
 ### 开源工具
 
