@@ -508,6 +508,7 @@ GEO 文章里流传较广的英文数字，逐条对照原文：只写原文的�
 | [新榜智汇 GEO 行业信源榜（2026-10）](https://geo.newrank.cn/news/11611) | 新榜智汇 2026/11 | 10 个行业 × 6 个平台（深度思考模式，月度更新，未披露样本量）：抖音占豆包总榜引用 43%，微信公众平台占元宝 14%，百家号占百度 AI 21% |
 | [QuestMobile 2026 购车场景下 AI 推荐机制研究报告](https://www.questmobile.com.cn/research/report/2125128544321359874) | QuestMobile 2026/11 | DeepSeek / 豆包 / 千问 / 元宝的车型推荐问答：引用率前 10 信源合计贡献 65.1% 内容，其中汽车垂直媒体占 46.9% |
 | [消费决策场景 AI 搜索洞察——2026 年重点行业 GEO 差异化策略研究报告](https://report.iresearch.cn/report/202608/4849.shtml) | 艾瑞咨询 2026/08 | 消费决策中的 AI 搜索行为，B2C / B2B 细分行业 GEO 策略与案例 |
+| [国内三大 AI 引擎怎么推荐消费品牌：90 次真实采集基准观察](https://maxgrowth.ai/research/cn-ai-engines-brand-recommendation-benchmark-2026-07.html) | MaxGrowth · GeoTrack 2026/07 | 10 品类 × 3 问型（30 题）× 千问/豆包/DeepSeek 单轮 90 次官方 API 联网采集（公开题面与可复核口径）：84/90 给出品牌推荐，两两前 3 品牌平均 Jaccard 仅 0.25–0.39；千问/DeepSeek 检索中知乎系占 34.4%/27.0%，豆包 113 条引用注释中知乎为 0 |
 
 ### 英文评测与研究报告
 
