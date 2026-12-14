@@ -393,6 +393,7 @@ robots.txt 之上正在形成的机器可读 AI 用途 / 许可声明机制。
 | [Semrush AI Visibility Toolkit](https://www.semrush.com/kb/1493-ai-visibility-toolkit) | AI 搜索可见度分析（Semrush 已于 2026-04 被 Adobe 收购） | 付费 |
 | [Profound](https://www.tryprofound.com/) | AI 搜索引用监测 | 付费 |
 | [新榜智汇 Geowise](https://geo.newrank.cn/) | 中文 AI 搜索可见度与信源监测，覆盖豆包 / 元宝 / DeepSeek / 千问等 | 付费 |
+| [青禾创想 KeyGEO](https://www.keygeo.cn/) | 国内 7 平台（豆包 / DeepSeek / 元宝 / Kimi / 千问 / 文心 / 小红书点点）AI 品牌体检与官网 32 项可读性免费检测 | 免费体检 / 付费订阅 |
 
 ### 开源工具
 
@@ -434,6 +435,7 @@ robots.txt 之上正在形成的机器可读 AI 用途 / 许可声明机制。
 | [yaojingang/GEOFlow](https://github.com/yaojingang/GEOFlow) | 开源 GEO 内容工程与多站点分发平台，含 AI 质检、托管站点与浏览器辅助发布（AGPL-3.0） |
 
 ---
+| [wanshan9000/keygeo-cli](https://github.com/wanshan9000/keygeo-cli) | MIT 开源的中文 GEO 与 AI SEO 检测 CLI / 本地 stdio MCP Server / Agent Skill（离线 HTML 体检、百度与 IndexNow 推送、AI 爬虫日志分析） |
 
 ## 课程与教程
 
