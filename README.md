@@ -425,6 +425,7 @@ robots.txt 之上正在形成的机器可读 AI 用途 / 许可声明机制。
 | [yaojingang/GEOInflow](https://github.com/yaojingang/GEOInflow) | 自托管网站与 AI 爬虫分析：爬虫身份与用途识别（含字节 / 百度 / Kimi / 腾讯混元）、抓取覆盖率、AI 搜索引荐与转化（MIT） |
 | [Fangx-AI/geo-doctor](https://github.com/Fangx-AI/geo-doctor) | 中英双语 GEO skill 集，覆盖豆包 / DeepSeek / Kimi / ChatGPT / Claude 的可见性采样、爬虫检查与复查流程，适用 Claude Code / Codex（MIT） |
 | [craftsail/craftsail-growth](https://github.com/craftsail/craftsail-growth) | 自托管 GEO 监测面板（单 Go 二进制），追踪 ChatGPT / Claude / Gemini / Perplexity / DeepSeek / Kimi / 豆包 / GLM / MiniMax 的品牌提及与引用（AGPL-3.0） |
+| [litich001/geo-recommendation-audit](https://github.com/litich001/geo-recommendation-audit) | Python 离线复核工具，按平台汇总豆包、DeepSeek、Kimi 等中文问答的人工标注，区分品牌提及、明确推荐、首选与链接引用（MIT） |
 
 ### 内容生成
 
